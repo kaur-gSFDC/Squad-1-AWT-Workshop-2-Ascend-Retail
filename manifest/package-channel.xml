@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Ascend Retail Returns Assistant - step 2 of 3: web chat channel and Testing Center suite.
+  Both reference the published agent, so deploy after `sf agent publish authoring-bundle` and `sf agent activate`.
+  Deploy:   sf project deploy start --manifest manifest/package-channel.xml
+  Then create the Embedded Service deployment Ascend_Retail_Chat in Setup before deploying manifest/package-site.xml.
+-->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Ascend_Retail_Returns_Tests</members>
+        <name>AiEvaluationDefinition</name>
+    </types>
+    <types>
+        <members>Ascend_Retail_Web_Chat</members>
+        <name>MessagingChannel</name>
+    </types>
+    <version>66.0</version>
+</Package>

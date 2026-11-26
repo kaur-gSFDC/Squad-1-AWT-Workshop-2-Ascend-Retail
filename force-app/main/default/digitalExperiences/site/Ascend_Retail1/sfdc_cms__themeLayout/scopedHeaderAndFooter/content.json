@@ -1,0 +1,102 @@
+{
+  "type": "sfdc_cms__themeLayout",
+  "title": "Scoped Header and Footer",
+  "contentBody": {
+    "component": {
+      "attributes": {
+        "hideThemeFooter": false,
+        "showThemeFooterAtBottom": true,
+        "stickyThemeHeader": false
+      },
+      "children": [
+        {
+          "children": [
+            {
+              "attributes": {
+                "backgroundImageConfig": "",
+                "backgroundImageOverlay": "rgba(0,0,0,0)",
+                "componentSpacerSize": "",
+                "layoutDirectionDesktop": "row",
+                "layoutDirectionMobile": "column",
+                "layoutDirectionTablet": "column",
+                "maxContentWidth": "",
+                "sectionColumnGutterWidth": "",
+                "sectionConfig": "{\"UUID\":\"9f461c36-ed80-4003-9ab5-e2dc892dda49\",\"columns\":[{\"UUID\":\"62b1b014-8f31-4e94-8e94-18f34c073ad1\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+                "sectionMinHeight": "",
+                "sectionVerticalAlign": "flex-start"
+              },
+              "children": [
+                {
+                  "id": "62b1b014-8f31-4e94-8e94-18f34c073ad1",
+                  "name": "headerSection",
+                  "title": "Theme Header",
+                  "type": "region"
+                }
+              ],
+              "definition": "community_layout:section",
+              "id": "9f461c36-ed80-4003-9ab5-e2dc892dda49",
+              "type": "component"
+            }
+          ],
+          "id": "2ad33f57-0516-484d-a2f2-ee9e0e6b47a8",
+          "name": "header",
+          "title": "Theme Header",
+          "type": "region"
+        },
+        {
+          "children": [
+            {
+              "attributes": {
+                "backgroundImageConfig": "",
+                "backgroundImageOverlay": "rgba(0,0,0,0)",
+                "componentSpacerSize": "",
+                "layoutDirectionDesktop": "row",
+                "layoutDirectionMobile": "column",
+                "layoutDirectionTablet": "column",
+                "maxContentWidth": "",
+                "sectionColumnGutterWidth": "",
+                "sectionConfig": "{\"UUID\":\"1ce6b438-2b36-4e6d-a2f3-b87fbf415868\",\"columns\":[{\"UUID\":\"b46c0294-28f2-477e-a795-4f2bdd963dbe\",\"columnName\":\"Column 1\",\"columnKey\":\"footerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+                "sectionMinHeight": "",
+                "sectionVerticalAlign": "flex-start"
+              },
+              "children": [
+                {
+                  "id": "b46c0294-28f2-477e-a795-4f2bdd963dbe",
+                  "name": "footerSection",
+                  "title": "Theme Footer",
+                  "type": "region",
+                  "children": [
+                    {
+                      "id": "96e8e06d-05f3-4c4c-b224-2956400d0a20",
+                      "type": "component",
+                      "definition": "experience_messaging:embeddedMessaging",
+                      "attributes": {
+                        "deploymentName": "Ascend_Retail_Chat",
+                        "scrtUrl": "https://trailsignup-ec0db538c82c3f.my.salesforce-scrt.com",
+                        "siteEndpoint": "https://trailsignup-ec0db538c82c3f.my.site.com/ESWAscendRetail1795604361632",
+                        "isExpSiteAuthMode": false,
+                        "hideChatButtonOnLoad": "Default",
+                        "clientVersion": "WebV2"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "definition": "community_layout:section",
+              "id": "1ce6b438-2b36-4e6d-a2f3-b87fbf415868",
+              "type": "component"
+            }
+          ],
+          "id": "ce046b70-5c64-4e44-b7e3-b4229adc5349",
+          "name": "footer",
+          "title": "Theme Footer",
+          "type": "region"
+        }
+      ],
+      "definition": "community_byo:scopedHeaderAndFooter",
+      "id": "b9171866-05b6-467f-b7fc-520571a30981",
+      "type": "component"
+    }
+  },
+  "urlName": "scoped-header-and-footer"
+}

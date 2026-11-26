@@ -1,0 +1,28 @@
+{
+  "required" : [ "shipmentNumber", "verifiedContactId", "returnReason" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "returnReason" : {
+      "title" : "Return Reason",
+      "description" : "The shopper's reason for returning the item, in their own words.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "shipmentNumber" : {
+      "title" : "Shipment Number",
+      "description" : "Shipment ID of the single shipment to return, exactly as listed by Get Order Shipments, for example SHP-0003.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "verifiedContactId" : {
+      "title" : "Verified Contact Id",
+      "description" : "Contact Id of the verified shopper from the agent variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

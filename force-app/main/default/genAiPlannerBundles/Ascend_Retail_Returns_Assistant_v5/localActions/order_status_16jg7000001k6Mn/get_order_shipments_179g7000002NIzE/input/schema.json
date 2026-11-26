@@ -1,0 +1,21 @@
+{
+  "required" : [ "verifiedContactId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "orderNumber" : {
+      "title" : "Order Number",
+      "description" : "Order number to look up, for example AR-10002.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "verifiedContactId" : {
+      "title" : "Verified Contact Id",
+      "description" : "Contact Id of the verified shopper from the agent variable.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

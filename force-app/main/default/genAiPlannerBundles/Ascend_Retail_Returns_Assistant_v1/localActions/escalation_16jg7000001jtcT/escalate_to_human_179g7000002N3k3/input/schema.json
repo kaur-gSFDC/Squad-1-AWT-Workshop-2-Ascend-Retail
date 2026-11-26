@@ -1,0 +1,35 @@
+{
+  "required" : [ "reason", "summary" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "orderNumber" : {
+      "title" : "Order Number",
+      "description" : "Order number discussed, if any. Leave blank if none.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "reason" : {
+      "title" : "Handoff Reason",
+      "description" : "Short reason for the handoff, for example Damaged item, Payment dispute, Shopper asked for a person.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "summary" : {
+      "title" : "Conversation Summary",
+      "description" : "Structured summary: shopper, order and item, request, what the agent did, why handed off, suggested next step.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "verifiedContactId" : {
+      "title" : "Verified Contact Id",
+      "description" : "Contact Id of the verified shopper from the agent variable, blank if not verified.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

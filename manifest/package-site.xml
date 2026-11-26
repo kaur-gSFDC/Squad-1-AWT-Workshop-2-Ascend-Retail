@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Ascend Retail Returns Assistant - step 3 of 3: the Ascend Retail Experience site with the chat.
+  The site pages embed the Embedded Service deployment Ascend_Retail_Chat, so create and publish it in Setup first.
+  Deploy:   sf project deploy start --manifest manifest/package-site.xml
+  Then publish the site in Experience Builder.
+-->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Ascend_Retail</members>
+        <name>CustomSite</name>
+    </types>
+    <types>
+        <members>site/Ascend_Retail1</members>
+        <name>DigitalExperienceBundle</name>
+    </types>
+    <types>
+        <members>Ascend_Retail1</members>
+        <name>DigitalExperienceConfig</name>
+    </types>
+    <types>
+        <members>Ascend Retail</members>
+        <name>Network</name>
+    </types>
+    <version>66.0</version>
+</Package>

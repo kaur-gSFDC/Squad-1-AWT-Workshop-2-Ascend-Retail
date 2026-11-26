@@ -1,0 +1,42 @@
+{
+  "type": "sfdc_cms__themeLayout",
+  "title": "Service Not Available Theme Layout",
+  "contentBody": {
+    "component": {
+      "attributes": {},
+      "children": [
+        {
+          "id": "da4a41d8-5110-486e-a9c4-2962b84daef5",
+          "name": "header",
+          "title": "Theme Header",
+          "type": "region"
+        },
+        {
+          "id": "679214cb-b695-4c88-9026-8ba6ee3cc513",
+          "name": "footer",
+          "title": "Theme Footer",
+          "type": "region",
+          "children": [
+            {
+              "id": "9220f62e-be00-4866-8517-183fd3fbab00",
+              "type": "component",
+              "definition": "experience_messaging:embeddedMessaging",
+              "attributes": {
+                "deploymentName": "Ascend_Retail_Chat",
+                "scrtUrl": "https://trailsignup-ec0db538c82c3f.my.salesforce-scrt.com",
+                "siteEndpoint": "https://trailsignup-ec0db538c82c3f.my.site.com/ESWAscendRetail1795604361632",
+                "isExpSiteAuthMode": false,
+                "hideChatButtonOnLoad": "Default",
+                "clientVersion": "WebV2"
+              }
+            }
+          ]
+        }
+      ],
+      "definition": "community_layout:simpleThemeLayout",
+      "id": "b2d1e1f4-7283-48b4-a3ed-6b9ba2d2e374",
+      "type": "component"
+    }
+  },
+  "urlName": "service-not-available-theme-layout"
+}

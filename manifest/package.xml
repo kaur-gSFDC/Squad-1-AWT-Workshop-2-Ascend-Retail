@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Ascend Retail Returns Assistant - step 1 of 3: the agent and everything it needs.
+  Deploy:   sf project deploy start --manifest manifest/package.xml
+  Then publish and activate the agent before deploying manifest/package-channel.xml.
+  Bot, BotVersion and GenAiPlannerBundle are not listed: `sf agent publish authoring-bundle` generates them.
+-->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Ascend_Retail_Returns_Assistant</members>
+        <name>AiAuthoringBundle</name>
+    </types>
+    <types>
+        <members>AR_ActionsTest</members>
+        <members>AR_CreateReturnRequest</members>
+        <members>AR_EscalateToHuman</members>
+        <members>AR_GetOrderShipments</members>
+        <members>AR_ReturnEligibility</members>
+        <members>AR_SearchPolicyKnowledge</members>
+        <members>AR_VerifyShopper</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Case.Shop_Order__c</members>
+        <members>Return_Policy__mdt.Return_Window_Days__c</members>
+        <members>Shop_Order__c.Contact__c</members>
+        <members>Shop_Order__c.Delivered_Date__c</members>
+        <members>Shop_Order__c.Final_Sale__c</members>
+        <members>Shop_Order__c.Item__c</members>
+        <members>Shop_Order__c.Order_Number__c</members>
+        <members>Shop_Order__c.Status__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Return_Policy.Default</members>
+        <name>CustomMetadata</name>
+    </types>
+    <types>
+        <members>Return_Policy__mdt</members>
+        <members>Shop_Order__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Shop_Order__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Ascend_Retail_Check_Rep_Availability</members>
+        <members>Ascend_Retail_Check_Return_Eligibility</members>
+        <members>Ascend_Retail_Create_Return_Request</members>
+        <members>Ascend_Retail_Escalate_To_Human</members>
+        <members>Ascend_Retail_Escalation_Routing</members>
+        <members>Ascend_Retail_Get_Order_Shipments</members>
+        <members>Ascend_Retail_Search_Policy_Knowledge</members>
+        <members>Ascend_Retail_Verify_Shopper</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Shop_Order__c-Shop Order Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>Shop_Order__c.Ascend_Orders</members>
+        <name>ListView</name>
+    </types>
+    <types>
+        <members>Ascend_Retail_Admin</members>
+        <members>Ascend_Retail_Agent_Access</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Ascend_Retail_Support</members>
+        <name>Queue</name>
+    </types>
+    <types>
+        <members>Ascend_Retail_Messaging</members>
+        <name>QueueRoutingConfig</name>
+    </types>
+    <types>
+        <members>CaseOrigin</members>
+        <members>CaseType</members>
+        <name>StandardValueSet</name>
+    </types>
+    <version>66.0</version>
+</Package>
